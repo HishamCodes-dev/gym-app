@@ -14,11 +14,15 @@ shared_preferences for local JSON persistence, flutter_localizations for Arabic 
 Almarai bundled as the UI font, CustomPainter for the ring and both charts.
 `flutter analyze` → No issues found. Golden tests render the screenshots.
 
-**Screenshots (in `screenshots/`).**
-- `gym-dashboard-light.png` — Dashboard, light
-- `gym-add-meal-light.png` — Add meal, light
-- `gym-water-dark.png` — Water, dark
-- `gym-week-dark.png` — Weekly charts, dark
+## Screenshots
+
+| Dashboard, light | Add meal, light |
+| --- | --- |
+| <img src="screenshots/gym-dashboard-light.png" width="230" alt="Dashboard, light theme"> | <img src="screenshots/gym-add-meal-light.png" width="230" alt="Add meal screen, light theme"> |
+
+| Water, dark | Weekly charts, dark |
+| --- | --- |
+| <img src="screenshots/gym-water-dark.png" width="230" alt="Water screen, dark theme"> | <img src="screenshots/gym-week-dark.png" width="230" alt="Weekly charts, dark theme"> |
 
 **How to run.** Open the folder in Android Studio (or `flutter pub get` then
 `flutter run`). Regenerate the screenshots with `flutter test --update-goldens`.
